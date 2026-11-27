@@ -402,3 +402,7 @@ install.sh                  Linux source installer (service setup deferred)
 packaging/README.md         Linux package ownership and release plan
 packaging/product.toml      Package paths and ownership metadata (plan only)
 ```
+
+## License
+
+BaradWatchU-Server is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version (`GPL-3.0-or-later`). It is distributed WITHOUT ANY WARRANTY; see [LICENSE](LICENSE) for the full text.

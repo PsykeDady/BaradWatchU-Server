@@ -410,3 +410,7 @@ install.sh                  Installer Linux da sorgenti (servizio differito)
 packaging/README.md         Piano pacchetti Linux e proprietà file
 packaging/product.toml      Metadati piano: percorsi e proprietà
 ```
+
+## Licenza
+
+BaradWatchU-Server è software libero: puoi ridistribuirlo e/o modificarlo secondo i termini della GNU General Public License pubblicata dalla Free Software Foundation, versione 3 o (a tua scelta) qualsiasi versione successiva (`GPL-3.0-or-later`). È distribuito SENZA ALCUNA GARANZIA; il testo completo è in [LICENSE](LICENSE).
